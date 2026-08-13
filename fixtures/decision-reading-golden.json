@@ -1,0 +1,3430 @@
+{
+  "version": 1,
+  "description": "Golden sample for evaluating model reading of Greek municipal decision documents (issue #617 phase 2). Labels: from-link = the meeting date of the opencouncil link (known ~1.6% bad-link noise, staging incl. Chania backfill, sampled 2026-08-14); unverified = no label yet, fill during adjudication; curated = hand-checked negatives. expected.decisionNumber starts null everywhere and is filled by adjudication. kind=other documents must read as meetingDate null.",
+  "bodies": [
+    {
+      "cityId": "argithea",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6041",
+      "unitIds": [
+        "83024"
+      ],
+      "notes": "unit «ΑΠΟΦΑΣΕΙΣ ΔΗΜΟΤΙΚΟΥ ΣΥΜΒΟΥΛΙΟΥ»; verified via linked ADA"
+    },
+    {
+      "cityId": "argithea",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6041",
+      "unitIds": [
+        "100086220"
+      ],
+      "notes": "unit «ΑΠΟΦΑΣΕΙΣ ΔΗΜΟΤΙΚΗΣ ΕΠΙΤΡΟΠΗΣ»; live Diavgeia only, absent from the 2026-03 seed snapshot; verified via linked ADA"
+    },
+    {
+      "cityId": "argos",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6042",
+      "unitIds": [
+        "83271"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "argos",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6042",
+      "unitIds": [
+        "100087485"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "athens",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6013",
+      "unitIds": [
+        "78341"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "athens",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6013",
+      "unitIds": [
+        "100085478"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "chalandri",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6314",
+      "unitIds": [
+        "79311"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "chalandri",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6314",
+      "unitIds": [
+        "100084212"
+      ],
+      "notes": "verified via linked ADA"
+    },
+    {
+      "cityId": "chania",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6318",
+      "unitIds": [
+        "83115"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "chania",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6318",
+      "unitIds": [
+        "100086019"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "orestiada",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6225",
+      "unitIds": [
+        "79399"
+      ],
+      "notes": "unit «ΓΡΑΦΕΙΟ ΠΡΑΚΤΙΚΩΝ ΔΣ & ΕΠΙΤΡΟΠΩΝ» — MIXED: also carries mayor acts and oath/resignation acts; verified via linked ADA"
+    },
+    {
+      "cityId": "orestiada",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6225",
+      "unitIds": [
+        "100086151"
+      ],
+      "notes": "live label «ΔΗΜΟΤΙΚΗ ΕΠΙΤΡΟΠΗ»; not ADA-verified (body has no links)"
+    },
+    {
+      "cityId": "samothraki",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6267",
+      "unitIds": [],
+      "notes": "NO body unit exists — decisions are tagged with the drafting department's unit (verified x2); org-wide fetch only"
+    },
+    {
+      "cityId": "samothraki",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6267",
+      "unitIds": [],
+      "notes": "NO body unit exists — same as council (verified x2); org-wide fetch only"
+    },
+    {
+      "cityId": "sparta",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6286",
+      "unitIds": [
+        "100033602"
+      ],
+      "notes": "SHARED unit «ΑΥΤ. ΤΜΗΜΑ ΥΠΟΣΤΗΡΙΞΗΣ ΑΙΡΕΤΩΝ ΚΑΙ ΣΥΛΛΟΓΙΚΩΝ ΟΡΓΑΝΩΝ» carries ΔΣ + ΔΕ + mayor acts; subject prefix Α.Δ.Σ. identifies the body; protocolNumber IS the decision number (chalandri-class)"
+    },
+    {
+      "cityId": "sparta",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6286",
+      "unitIds": [
+        "100033602"
+      ],
+      "notes": "same shared unit; subject prefix Α.Δ.Ε.; DB value 87726 is WRONG (that unit is ΔΗΜΟΤΙΚΗ ΕΠΙΤΡΟΠΗ ΠΑΙΔΕΙΑΣ, the school committee)"
+    },
+    {
+      "cityId": "vrilissia",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6061",
+      "unitIds": [
+        "80700"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "vrilissia",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6061",
+      "unitIds": [
+        "100085541"
+      ],
+      "notes": "already in DB"
+    },
+    {
+      "cityId": "xylokastro",
+      "name": "Δημοτικό Συμβούλιο",
+      "orgUid": "6222",
+      "unitIds": [
+        "87737"
+      ],
+      "notes": "org uid 6222 «ΔΗΜΟΣ ΞΥΛΟΚΑΣΤΡΟΥ - ΕΥΡΩΣΤΙΝΗΣ» missing from DB entirely; from seed snapshot, not ADA-verified (no links exist)"
+    },
+    {
+      "cityId": "xylokastro",
+      "name": "Δημοτική Επιτροπή",
+      "orgUid": "6222",
+      "unitIds": [
+        "100085589"
+      ],
+      "notes": "from seed snapshot, not ADA-verified (no links exist)"
+    }
+  ],
+  "documents": [
+    {
+      "ada": "91ΙΜΩΨ3-ΤΑ6",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/91ΙΜΩΨ3-ΤΑ6",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ9ΟΣΩΨ3-Π6Λ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ9ΟΣΩΨ3-Π6Λ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "68ΛΠΩΨ3-Γ1Ρ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/68ΛΠΩΨ3-Γ1Ρ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΖΧΧΩΨ3-Ξ3Τ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΖΧΧΩΨ3-Ξ3Τ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ6ΘΡΩΨ3-ΡΞΜ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ6ΘΡΩΨ3-ΡΞΜ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΠΩΝΩΨ3-ΞΥΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΠΩΝΩΨ3-ΞΥΖ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-08-04",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΞΧΝΩΨ3-ΠΛ8",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΞΧΝΩΨ3-ΠΛ8",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ66ΜΩΨ3-ΞΜΔ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ66ΜΩΨ3-ΞΜΔ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΥΧΓΩΨ3-9ΛΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΥΧΓΩΨ3-9ΛΝ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Σ4ΣΩΨ3-7Υ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Σ4ΣΩΨ3-7Υ3",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "938ΠΩΨ3-ΤΑ7",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/938ΠΩΨ3-ΤΑ7",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "918ΕΩΨ3-ΦΓΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/918ΕΩΨ3-ΦΓΩ",
+      "cityId": "argithea",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΕΨΠΩΨ3-Π9Α",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΕΨΠΩΨ3-Π9Α",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΝΜΡΩΨ3-ΑΦ7",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΝΜΡΩΨ3-ΑΦ7",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "62ΜΛΩΨ3-6ΝΒ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/62ΜΛΩΨ3-6ΝΒ",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΧΜΧΩΨ3-9Σ8",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΧΜΧΩΨ3-9Σ8",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ09ΤΩΨ3-ΘΤΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ09ΤΩΨ3-ΘΤΝ",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "90ΚΟΩΨ3-ΦΡΧ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/90ΚΟΩΨ3-ΦΡΧ",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΤ9ΒΩΨ3-ΚΧ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΤ9ΒΩΨ3-ΚΧ3",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "91ΛΩΩΨ3-Η6Ο",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/91ΛΩΩΨ3-Η6Ο",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΜΗΩΩΨ3-342",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΜΗΩΩΨ3-342",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "90Ν5ΩΨ3-Κ79",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/90Ν5ΩΨ3-Κ79",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Λ2ΟΩΨ3-ΨΚ5",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Λ2ΟΩΨ3-ΨΚ5",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΚΡΗΩΨ3-ΙΑΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΚΡΗΩΨ3-ΙΑΟ",
+      "cityId": "argithea",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΓ87ΩΨΔ-6Μ7",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΓ87ΩΨΔ-6Μ7",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-14",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΓΠΓΩΨΔ-ΤΣ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΓΠΓΩΨΔ-ΤΣ3",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-14",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΡΡΣΩΨΔ-ΡΤ0",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΡΡΣΩΨΔ-ΡΤ0",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΞΡ5ΩΨΔ-Ζ97",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΞΡ5ΩΨΔ-Ζ97",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΩ3ΩΩΨΔ-Τ69",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΩ3ΩΩΨΔ-Τ69",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-14",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6Χ95ΩΨΔ-ΨΓΗ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6Χ95ΩΨΔ-ΨΓΗ",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΦΧΚΩΨΔ-7ΙΙ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΦΧΚΩΨΔ-7ΙΙ",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-14",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΡΟΖΩΨΔ-ΑΑΕ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΡΟΖΩΨΔ-ΑΑΕ",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΣΟΗΩΨΔ-ΧΘΙ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΣΟΗΩΨΔ-ΧΘΙ",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΑΕΥΩΨΔ-ΗΑΔ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΑΕΥΩΨΔ-ΗΑΔ",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-14",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ204ΩΨΔ-Γ9Ψ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ204ΩΨΔ-Γ9Ψ",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-14",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΥΟΞΩΨΔ-ΦΒΘ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΥΟΞΩΨΔ-ΦΒΘ",
+      "cityId": "argos",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΙΔ6ΩΨΔ-5Ο5",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΙΔ6ΩΨΔ-5Ο5",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΡΞΔΩΨΔ-ΜΩ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΡΞΔΩΨΔ-ΜΩ3",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-12-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ2Δ0ΩΨΔ-ΙΕΦ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ2Δ0ΩΨΔ-ΙΕΦ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΕΜΠΞΩΨΔ-ΕΔΔ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΕΜΠΞΩΨΔ-ΕΔΔ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ1Ψ3ΩΨΔ-ΗΨΥ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ1Ψ3ΩΨΔ-ΗΨΥ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΣ3ΩΩΨΔ-ΙΣΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΣ3ΩΩΨΔ-ΙΣΟ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΑΠΔΩΨΔ-ΣΛΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΑΠΔΩΨΔ-ΣΛΝ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-12",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΕΜ9ΩΩΨΔ-7ΡΘ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΕΜ9ΩΩΨΔ-7ΡΘ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6Μ80ΩΨΔ-04Σ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6Μ80ΩΨΔ-04Σ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΠΧΦΩΨΔ-Λ0Π",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΠΧΦΩΨΔ-Λ0Π",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Γ9ΟΩΨΔ-Κ5Γ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Γ9ΟΩΨΔ-Κ5Γ",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΠΝΔΩΨΔ-26Ω",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΠΝΔΩΨΔ-26Ω",
+      "cityId": "argos",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ58ΘΩ6Μ-ΡΡΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ58ΘΩ6Μ-ΡΡΟ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΓ7ΣΩ6Μ-Ω6Π",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΓ7ΣΩ6Μ-Ω6Π",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΚΠΠΩ6Μ-ΕΦΧ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΚΠΠΩ6Μ-ΕΦΧ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΩΙ0Ω6Μ-ΟΥΚ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΩΙ0Ω6Μ-ΟΥΚ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΣΗ7Ω6Μ-7ΩΓ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΣΗ7Ω6Μ-7ΩΓ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-08-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ5Χ3Ω6Μ-ΙΤΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ5Χ3Ω6Μ-ΙΤΝ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "639ΝΩ6Μ-ΓΓΔ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/639ΝΩ6Μ-ΓΓΔ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΑΟ3Ω6Μ-ΜΟΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΑΟ3Ω6Μ-ΜΟΖ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΠΙΑΩ6Μ-ΙΨ8",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΠΙΑΩ6Μ-ΙΨ8",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-08-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΛΗΥΩ6Μ-8ΒΗ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΛΗΥΩ6Μ-8ΒΗ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ84ΡΩ6Μ-ΛΗ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ84ΡΩ6Μ-ΛΗ9",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-08-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΣΥΞΩ6Μ-ΕΗΕ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΣΥΞΩ6Μ-ΕΗΕ",
+      "cityId": "athens",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΣ8ΧΩ6Μ-ΤΟΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΣ8ΧΩ6Μ-ΤΟΩ",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-03-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "637ΥΩ6Μ-Ζ36",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/637ΥΩ6Μ-Ζ36",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ750Ω6Μ-4ΦΣ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ750Ω6Μ-4ΦΣ",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΗΩΣΩ6Μ-4ΩΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΗΩΣΩ6Μ-4ΩΟ",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΕΟΕΩ6Μ-ΒΣ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΕΟΕΩ6Μ-ΒΣ9",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΠΧΤΩ6Μ-ΟΤΚ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΠΧΤΩ6Μ-ΟΤΚ",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Δ8ΓΩ6Μ-Ε1Σ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Δ8ΓΩ6Μ-Ε1Σ",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-03-09",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ0Α7Ω6Μ-Δ05",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ0Α7Ω6Μ-Δ05",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΝ52Ω6Μ-Ω2Ι",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΝ52Ω6Μ-Ω2Ι",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ7ΤΘΩ6Μ-ΨΧ1",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ7ΤΘΩ6Μ-ΨΧ1",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΚΤ0Ω6Μ-ΜΗΙ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΚΤ0Ω6Μ-ΜΗΙ",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-03-09",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΧΨΣΩ6Μ-5Τ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΧΨΣΩ6Μ-5Τ9",
+      "cityId": "athens",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΔΔΦΩΗΔ-ΕΡ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΔΔΦΩΗΔ-ΕΡ3",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-16",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "68Ξ8ΩΗΔ-3ΜΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/68Ξ8ΩΗΔ-3ΜΩ",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-16",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "97Ζ4ΩΗΔ-Γ5Ω",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/97Ζ4ΩΗΔ-Γ5Ω",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "92ΦΣΩΗΔ-Ζ7Ν",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/92ΦΣΩΗΔ-Ζ7Ν",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-16",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "62ΖΑΩΗΔ-Κ06",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/62ΖΑΩΗΔ-Κ06",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Μ7ΖΩΗΔ-ΦΟ7",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Μ7ΖΩΗΔ-ΦΟ7",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΘΑΚΩΗΔ-92Β",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΘΑΚΩΗΔ-92Β",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ2ΟΒΩΗΔ-ΦΝΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ2ΟΒΩΗΔ-ΦΝΝ",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-16",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΗΛ8ΩΗΔ-Ω6Ι",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΗΛ8ΩΗΔ-Ω6Ι",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "911ΖΩΗΔ-ΘΩ1",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/911ΖΩΗΔ-ΘΩ1",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΩΖΝΩΗΔ-ΒΟΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΩΖΝΩΗΔ-ΒΟΖ",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΣΧΑΩΗΔ-Λ6Β",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΣΧΑΩΗΔ-Λ6Β",
+      "cityId": "chalandri",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "96Β4ΩΗΔ-0ΑΕ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/96Β4ΩΗΔ-0ΑΕ",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-02-11",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΩΕΝΩΗΔ-ΝΤ7",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΩΕΝΩΗΔ-ΝΤ7",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-02-11",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΦΧ5ΩΗΔ-ΙΣ4",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΦΧ5ΩΗΔ-ΙΣ4",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-02-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Ι6ΞΩΗΔ-59Σ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Ι6ΞΩΗΔ-59Σ",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-02-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΚΗΡΩΗΔ-ΨΥ8",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΚΗΡΩΗΔ-ΨΥ8",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "91ΩΩΩΗΔ-ΕΙ8",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/91ΩΩΩΗΔ-ΕΙ8",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ6ΧΓΩΗΔ-ΝΔ7",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ6ΧΓΩΗΔ-ΝΔ7",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-26",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΦΗ0ΩΗΔ-ΒΥΥ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΦΗ0ΩΗΔ-ΒΥΥ",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-26",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΚΘΘΩΗΔ-ΤΦ1",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΚΘΘΩΗΔ-ΤΦ1",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΓΩΩΩΗΔ-ΛΧΜ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΓΩΩΩΗΔ-ΛΧΜ",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΧΧ4ΩΗΔ-4Μ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΧΧ4ΩΗΔ-4Μ9",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-26",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "95ΧΗΩΗΔ-ΔΓΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/95ΧΗΩΗΔ-ΔΓΑ",
+      "cityId": "chalandri",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-26",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΞΨΕΩΗ5-ΩΒΘ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΞΨΕΩΗ5-ΩΒΘ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-05-05",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "970ΞΩΗ5-ΨΙΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/970ΞΩΗ5-ΨΙΖ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-07-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΗ3ΧΩΗ5-715",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΗ3ΧΩΗ5-715",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΕ9ΜΩΗ5-ΤΑΒ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΕ9ΜΩΗ5-ΤΑΒ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-10-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΕΜΘΩΗ5-01Ξ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΕΜΘΩΗ5-01Ξ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-02-02",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "97ΔΜΩΗ5-ΨΒΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/97ΔΜΩΗ5-ΨΒΩ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-10-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΗ19ΩΗ5-ΙΡΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΗ19ΩΗ5-ΙΡΩ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-08-05",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Ο2ΟΩΗ5-ΙΦΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Ο2ΟΩΗ5-ΙΦΝ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-03-04",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΧΜΖΩΗ5-ΠΕ6",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΧΜΖΩΗ5-ΠΕ6",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΚΚ5ΩΗ5-ΚΛΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΚΚ5ΩΗ5-ΚΛΞ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-03-26",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΠΒΩΩΗ5-ΖΞΗ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΠΒΩΩΗ5-ΖΞΗ",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-04-07",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Φ8ΝΩΗ5-Λ16",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Φ8ΝΩΗ5-Λ16",
+      "cityId": "chania",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-08-05",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ5ΜΟΩΗ5-Ν03",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ5ΜΟΩΗ5-Ν03",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-01-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "63Λ9ΩΗ5-Λ8Ε",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/63Λ9ΩΗ5-Λ8Ε",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-11-26",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΩΝΣΩΗ5-ΞΒΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΩΝΣΩΗ5-ΞΒΑ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΜΘΨΩΗ5-Ι4Δ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΜΘΨΩΗ5-Ι4Δ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΛΑ0ΩΗ5-4ΚΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΛΑ0ΩΗ5-4ΚΑ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-02-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΨ99ΩΗ5-Γ86",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΨ99ΩΗ5-Γ86",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-12-10",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΚΖΠΩΗ5-Τ3Μ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΚΖΠΩΗ5-Τ3Μ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-10-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΣΞ4ΩΗ5-Δ0Χ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΣΞ4ΩΗ5-Δ0Χ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΖΧΔΩΗ5-Γ4Ζ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΖΧΔΩΗ5-Γ4Ζ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-12-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6Υ32ΩΗ5-ΝΩΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6Υ32ΩΗ5-ΝΩΝ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-02-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΟΖΖΩΗ5-6ΛΤ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΟΖΖΩΗ5-6ΛΤ",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-06-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "93Ξ5ΩΗ5-Μ9Β",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/93Ξ5ΩΗ5-Μ9Β",
+      "cityId": "chania",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-15",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΥΚΟΩΞΒ-ΕΤΗ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΥΚΟΩΞΒ-ΕΤΗ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ9ΟΝΩΞΒ-9ΝΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ9ΟΝΩΞΒ-9ΝΟ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ2ΠΔΩΞΒ-ΦΨΓ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ2ΠΔΩΞΒ-ΦΨΓ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "94ΠΘΩΞΒ-ΘΦΒ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/94ΠΘΩΞΒ-ΘΦΒ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΘΖΣΩΞΒ-ΤΩ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΘΖΣΩΞΒ-ΤΩ9",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-18",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΜΨ2ΩΞΒ-ΦΗ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΜΨ2ΩΞΒ-ΦΗ3",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ78ΦΩΞΒ-843",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ78ΦΩΞΒ-843",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΧ6ΛΩΞΒ-Ν1Ο",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΧ6ΛΩΞΒ-Ν1Ο",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Ι6ΜΩΞΒ-20Ψ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Ι6ΜΩΞΒ-20Ψ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ7ΖΛΩΞΒ-2ΞΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ7ΖΛΩΞΒ-2ΞΑ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΩΛΡΩΞΒ-ΝΛΙ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΩΛΡΩΞΒ-ΝΛΙ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΖΨΑΩΞΒ-ΨΞΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΖΨΑΩΞΒ-ΨΞΞ",
+      "cityId": "orestiada",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ0ΒΛΩ1Λ-ΑΛ4",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ0ΒΛΩ1Λ-ΑΛ4",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ4ΞΒΩ1Λ-837",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ4ΞΒΩ1Λ-837",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΕΓΞΩ1Λ-ΥΥΠ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΕΓΞΩ1Λ-ΥΥΠ",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΥΠΦΩ1Λ-ΞΤ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΥΠΦΩ1Λ-ΞΤ9",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Υ23Ω1Λ-Ζ2Ρ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Υ23Ω1Λ-Ζ2Ρ",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΞΘΟΩ1Λ-ΞΚΡ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΞΘΟΩ1Λ-ΞΚΡ",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "651ΤΩ1Λ-Ζ7Μ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/651ΤΩ1Λ-Ζ7Μ",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΦΕΗΩ1Λ-4Μ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΦΕΗΩ1Λ-4Μ9",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Ρ5ΒΩ1Λ-ΖΓΡ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Ρ5ΒΩ1Λ-ΖΓΡ",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΥΘ2Ω1Λ-ΕΔ0",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΥΘ2Ω1Λ-ΕΔ0",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΥ14Ω1Λ-94Ε",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΥ14Ω1Λ-94Ε",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-28",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ98ΘΩ1Λ-ΖΛΥ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ98ΘΩ1Λ-ΖΛΥ",
+      "cityId": "samothraki",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΝΨΤΩ1Λ-ΘΗΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΝΨΤΩ1Λ-ΘΗΟ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΜΕΛΩ1Λ-ΑΣΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΜΕΛΩ1Λ-ΑΣΟ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΝΦΥΩ1Λ-ΣΘΗ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΝΦΥΩ1Λ-ΣΘΗ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ478Ω1Λ-ΦΗ0",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ478Ω1Λ-ΦΗ0",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΕΛΜΩΩ1Λ-ΙΣΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΕΛΜΩΩ1Λ-ΙΣΩ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Ζ4ΨΩ1Λ-Π2Λ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Ζ4ΨΩ1Λ-Π2Λ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΙΒΞΩ1Λ-ΞΞΦ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΙΒΞΩ1Λ-ΞΞΦ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΕΚ58Ω1Λ-Ε70",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΕΚ58Ω1Λ-Ε70",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ε70ΡΩ1Λ-3ΨΦ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ε70ΡΩ1Λ-3ΨΦ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΒΥΘΩ1Λ-Β92",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΒΥΘΩ1Λ-Β92",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΛΨ0Ω1Λ-ΓΡΤ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΛΨ0Ω1Λ-ΓΡΤ",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΑΛΞΩ1Λ-Β6Β",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΑΛΞΩ1Λ-Β6Β",
+      "cityId": "samothraki",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ93ΙΩ1Ν-Γ1Κ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ93ΙΩ1Ν-Γ1Κ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-10",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΓ0ΗΩ1Ν-Μ74",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΓ0ΗΩ1Ν-Μ74",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΧΜ1Ω1Ν-ΕΑΣ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΧΜ1Ω1Ν-ΕΑΣ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-17",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΟΛΖΩ1Ν-ΘΞΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΟΛΖΩ1Ν-ΘΞΑ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΩΞΑΩ1Ν-ΘΤ2",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΩΞΑΩ1Ν-ΘΤ2",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-10",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΔΥΒΩ1Ν-ΨΨΣ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΔΥΒΩ1Ν-ΨΨΣ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΑΑ0Ω1Ν-Α67",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΑΑ0Ω1Ν-Α67",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-17",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΟΖΖΩ1Ν-7Χ1",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΟΖΖΩ1Ν-7Χ1",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-17",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΔΙΖΩ1Ν-3ΩΒ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΔΙΖΩ1Ν-3ΩΒ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΑΚΓΩ1Ν-ΥΩΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΑΚΓΩ1Ν-ΥΩΞ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-17",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΣΘΑΩ1Ν-ΔΦΡ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΣΘΑΩ1Ν-ΔΦΡ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-17",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΝ5ΔΩ1Ν-ΧΞ7",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΝ5ΔΩ1Ν-ΧΞ7",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-06",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΧ06Ω9Ρ-9Υ5",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΧ06Ω9Ρ-9Υ5",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΤΘ9Ω9Ρ-ΥΔΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΤΘ9Ω9Ρ-ΥΔΖ",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΩΩ9Ω9Ρ-42Ξ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΩΩ9Ω9Ρ-42Ξ",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "95ΣΔΩ9Ρ-ΥΘΣ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/95ΣΔΩ9Ρ-ΥΘΣ",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΩΖΩΩ9Ρ-2Κ4",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΩΖΩΩ9Ρ-2Κ4",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΕΧΗΖΩ9Ρ-ΕΨΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΕΧΗΖΩ9Ρ-ΕΨΞ",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΣΦΔΩ9Ρ-Ψ7Δ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΣΦΔΩ9Ρ-Ψ7Δ",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΗ9ΥΩ9Ρ-Δ8Ω",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΗ9ΥΩ9Ρ-Δ8Ω",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΒΒΨΩ9Ρ-ΜΨΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΒΒΨΩ9Ρ-ΜΨΞ",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6Δ3ΖΩ9Ρ-5Η1",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6Δ3ΖΩ9Ρ-5Η1",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Λ66Ω9Ρ-ΜΨΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Λ66Ω9Ρ-ΜΨΞ",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-20",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ314Ω9Ρ-30Η",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ314Ω9Ρ-30Η",
+      "cityId": "vrilissia",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΙΥΖΩ9Ρ-28Ε",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΙΥΖΩ9Ρ-28Ε",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "92ΞΡΩ9Ρ-1Τ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/92ΞΡΩ9Ρ-1Τ3",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΨΝ6Ω9Ρ-ΙΛ6",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΨΝ6Ω9Ρ-ΙΛ6",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΨΝΝΩ9Ρ-ΒΝΘ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΨΝΝΩ9Ρ-ΒΝΘ",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΞΙΨΩ9Ρ-ΟΜΕ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΞΙΨΩ9Ρ-ΟΜΕ",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-27",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΖΧΡΩ9Ρ-ΧΩΓ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΖΧΡΩ9Ρ-ΧΩΓ",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ5ΒΨΩ9Ρ-75Ο",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ5ΒΨΩ9Ρ-75Ο",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-02-04",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6Υ7ΨΩ9Ρ-ΧΛΛ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6Υ7ΨΩ9Ρ-ΧΛΛ",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "96Η6Ω9Ρ-Ρ0Η",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/96Η6Ω9Ρ-Ρ0Η",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ7ΚΔΩ9Ρ-ΩΝΣ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ7ΚΔΩ9Ρ-ΩΝΣ",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΥΙΒΩ9Ρ-1ΝΒ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΥΙΒΩ9Ρ-1ΝΒ",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΜΞ6Ω9Ρ-5ΜΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΜΞ6Ω9Ρ-5ΜΝ",
+      "cityId": "vrilissia",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-03",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΛΝ2ΩΡΦ-ΛΧΙ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΛΝ2ΩΡΦ-ΛΧΙ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-10-14",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "613ΨΩΡΦ-ΑΧ0",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/613ΨΩΡΦ-ΑΧ0",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-11-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΦΥΑΩΡΦ-0ΞΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΦΥΑΩΡΦ-0ΞΑ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΞ96ΩΡΦ-ΖΣ4",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΞ96ΩΡΦ-ΖΣ4",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "92Π8ΩΡΦ-ΨΞΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/92Π8ΩΡΦ-ΨΞΑ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "97ΥΒΩΡΦ-Θ6Λ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/97ΥΒΩΡΦ-Θ6Λ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-12-09",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΤ73ΩΡΦ-ΞΟΛ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΤ73ΩΡΦ-ΞΟΛ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-30",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ1ΕΣΩΡΦ-ΧΡΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ1ΕΣΩΡΦ-ΧΡΑ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-06-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ8ΒΦΩΡΦ-ΙΙΘ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ8ΒΦΩΡΦ-ΙΙΘ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-01",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6Δ0ΛΩΡΦ-Η4Φ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6Δ0ΛΩΡΦ-Η4Φ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-11-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9Τ9ΚΩΡΦ-ΕΡΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Τ9ΚΩΡΦ-ΕΡΞ",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-26",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6Η7ΛΩΡΦ-4Δ4",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6%CE%977%CE%9B%CE%A9%CE%A1%CE%A6-4%CE%944",
+      "cityId": "zografou",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-11-25",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΔΙ9ΩΡΦ-1ΩΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΔΙ9ΩΡΦ-1ΩΖ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-10-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΗΒΓΩΡΦ-ΟΔΤ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΗΒΓΩΡΦ-ΟΔΤ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-10-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΕΦΖΤΩΡΦ-7ΥΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΕΦΖΤΩΡΦ-7ΥΩ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "6ΑΥ2ΩΡΦ-ΨΤΤ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΑΥ2ΩΡΦ-ΨΤΤ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΤ36ΩΡΦ-ΖΣΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΤ36ΩΡΦ-ΖΣΖ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΗΒΨΩΡΦ-5ΙΕ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΗΒΨΩΡΦ-5ΙΕ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-10-22",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ74ΜΩΡΦ-ΝΙΦ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ74ΜΩΡΦ-ΝΙΦ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-21",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ψ2ΛΖΩΡΦ-Η5Σ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ2ΛΖΩΡΦ-Η5Σ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-01-29",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΨΛΙΗΩΡΦ-Ξ6Φ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΛΙΗΩΡΦ-Ξ6Φ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9ΙΙ7ΩΡΦ-Γ49",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΙΙ7ΩΡΦ-Γ49",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-23",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "9836ΩΡΦ-6ΞΒ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9836ΩΡΦ-6ΞΒ",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2025-11-13",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "Ρ4ΙΚΩΡΦ-6Φ0",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ4ΙΚΩΡΦ-6Φ0",
+      "cityId": "zografou",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-04-24",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link"
+    },
+    {
+      "ada": "ΡΨΜΒΩΞΠ-Α9Τ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΨΜΒΩΞΠ-Α9Τ",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΛΑΖΩΞΠ-ΒΜΦ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΛΑΖΩΞΠ-ΒΜΦ",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "63ΡΤΩΞΠ-ΗΧΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/63ΡΤΩΞΠ-ΗΧΝ",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΒΝΖΩΞΠ-ΓΦ4",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΒΝΖΩΞΠ-ΓΦ4",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ53ΣΩΞΠ-573",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ53ΣΩΞΠ-573",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΙΙΣΩΞΠ-5ΝΠ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΙΙΣΩΞΠ-5ΝΠ",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9ΓΘΩΩΞΠ-ΜΚ9",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΓΘΩΩΞΠ-ΜΚ9",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΥ7ΔΩΞΠ-619",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΥ7ΔΩΞΠ-619",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "96ΖΞΩΞΠ-ΚΜΨ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/96ΖΞΩΞΠ-ΚΜΨ",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΞΘ9ΩΞΠ-29Π",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΞΘ9ΩΞΠ-29Π",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ20ΣΩΞΠ-ΝΧΜ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ20ΣΩΞΠ-ΝΧΜ",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9ΨΑΘΩΞΠ-ΓΡΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΨΑΘΩΞΠ-ΓΡΝ",
+      "cityId": "xylokastro",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΧΨ8ΩΞΠ-Π1Κ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΧΨ8ΩΞΠ-Π1Κ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΟΨΦΩΞΠ-Ψ0Ψ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΟΨΦΩΞΠ-Ψ0Ψ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9ΩΛΑΩΞΠ-ΨΗΗ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΩΛΑΩΞΠ-ΨΗΗ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9Υ6ΘΩΞΠ-Δ0Λ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Υ6ΘΩΞΠ-Δ0Λ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΨΡΙΩΞΠ-1ΗΝ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΨΡΙΩΞΠ-1ΗΝ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9ΩΞΔΩΞΠ-Β2Δ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΩΞΔΩΞΠ-Β2Δ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "93ΝΞΩΞΠ-ΜΞ2",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/93ΝΞΩΞΠ-ΜΞ2",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "6ΤΔΩΩΞΠ-ΡΨΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΤΔΩΩΞΠ-ΡΨΖ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9ΔΓΩΩΞΠ-ΥΟΦ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΔΓΩΩΞΠ-ΥΟΦ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ23ΤΩΞΠ-ΜΡΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ23ΤΩΞΠ-ΜΡΖ",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ6ΒΜΩΞΠ-70Ν",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ6ΒΜΩΞΠ-70Ν",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ4ΑΤΩΞΠ-Ρ1Π",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ4ΑΤΩΞΠ-Ρ1Π",
+      "cityId": "xylokastro",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΒΤΔΩΞΒ-455",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΒΤΔΩΞΒ-455",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9ΧΘ6ΩΞΒ-ΔΘΥ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΧΘ6ΩΞΒ-ΔΘΥ",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9Α66ΩΞΒ-Θ3Δ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Α66ΩΞΒ-Θ3Δ",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "99ΚΜΩΞΒ-ΗΝΤ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/99ΚΜΩΞΒ-ΗΝΤ",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΕΒΟΤΩΞΒ-Φ9Ξ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΕΒΟΤΩΞΒ-Φ9Ξ",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΨ9ΖΩΞΒ-ΧΦΚ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΨ9ΖΩΞΒ-ΧΦΚ",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΡΔ6ΩΞΒ-ΘΣΞ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΡΔ6ΩΞΒ-ΘΣΞ",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "90ΓΒΩΞΒ-Σ05",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/90ΓΒΩΞΒ-Σ05",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΔΓΞΩΞΒ-Μ15",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΔΓΞΩΞΒ-Μ15",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9Ι6ΚΩΞΒ-Β31",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9Ι6ΚΩΞΒ-Β31",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "9ΛΧΒΩΞΒ-ΞΟ5",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΛΧΒΩΞΒ-ΞΟ5",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΒ85ΩΞΒ-ΒΓΗ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΒ85ΩΞΒ-ΒΓΗ",
+      "cityId": "orestiada",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ9ΜΥΩ1Ν-ΑΤΚ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ9ΜΥΩ1Ν-ΑΤΚ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "99Ξ2Ω1Ν-ΥΦΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/99Ξ2Ω1Ν-ΥΦΟ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ6Τ9Ω1Ν-19Μ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ6Τ9Ω1Ν-19Μ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΞ1ΞΩ1Ν-ΙΡΠ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΞ1ΞΩ1Ν-ΙΡΠ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΟ9ΑΩ1Ν-3ΗΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΟ9ΑΩ1Ν-3ΗΖ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΩ0ΗΩ1Ν-ΒΚΩ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΩ0ΗΩ1Ν-ΒΚΩ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΡΤΘΨΩ1Ν-ΤΤΟ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΤΘΨΩ1Ν-ΤΤΟ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΒΓΒΩ1Ν-ΧΝ3",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΒΓΒΩ1Ν-ΧΝ3",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΓΨΧΩ1Ν-Ρ08",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΓΨΧΩ1Ν-Ρ08",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "65ΙΠΩ1Ν-521",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/65ΙΠΩ1Ν-521",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "6ΧΤΤΩ1Ν-ΙΜ5",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/6ΧΤΤΩ1Ν-ΙΜ5",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "Ψ20ΗΩ1Ν-ΓΒΑ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ20ΗΩ1Ν-ΓΒΑ",
+      "cityId": "sparta",
+      "body": "Δημοτική Επιτροπή",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "unverified"
+    },
+    {
+      "ada": "ΨΥΕΥΩ1Ν-ΕΕΦ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΥΕΥΩ1Ν-ΕΕΦ",
+      "cityId": "sparta",
+      "body": "—",
+      "kind": "other",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "curated",
+      "notes": "mayor/service act published in the shared collective-organs unit; not a ΔΣ/ΔΕ decision"
+    },
+    {
+      "ada": "ΡΒΝΠΩ1Ν-ΓΕΓ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΒΝΠΩ1Ν-ΓΕΓ",
+      "cityId": "sparta",
+      "body": "—",
+      "kind": "other",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "curated",
+      "notes": "mayor/service act published in the shared collective-organs unit; not a ΔΣ/ΔΕ decision"
+    },
+    {
+      "ada": "9ΒΙΓΩ1Ν-ΘΕΚ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΒΙΓΩ1Ν-ΘΕΚ",
+      "cityId": "sparta",
+      "body": "—",
+      "kind": "other",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "curated",
+      "notes": "mayor/service act published in the shared collective-organs unit; not a ΔΣ/ΔΕ decision"
+    },
+    {
+      "ada": "Ψ963Ω1Ν-ΦΔΛ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ963Ω1Ν-ΦΔΛ",
+      "cityId": "sparta",
+      "body": "—",
+      "kind": "other",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "curated",
+      "notes": "mayor/service act published in the shared collective-organs unit; not a ΔΣ/ΔΕ decision"
+    },
+    {
+      "ada": "9ΞΨ9ΩΞΒ-Ν89",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΞΨ9ΩΞΒ-Ν89",
+      "cityId": "orestiada",
+      "body": "—",
+      "kind": "other",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "curated",
+      "notes": "oath summons (ΚΛΗΣΗ ΓΙΑ ΟΡΚΩΜΟΣΙΑ) published in orestiada's council-minutes office unit; not a decision"
+    },
+    {
+      "ada": "94Π2ΩΞΒ-ΙΘ8",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/94Π2ΩΞΒ-ΙΘ8",
+      "cityId": "orestiada",
+      "body": "—",
+      "kind": "other",
+      "expected": {
+        "meetingDate": null,
+        "decisionNumber": null
+      },
+      "labelProvenance": "curated",
+      "notes": "mayoral declaratory act (ΔΙΑΠΙΣΤΩΤΙΚΗ ΠΡΑΞΗ) in the same unit; not a council decision"
+    }
+  ]
+}
