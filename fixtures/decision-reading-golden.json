@@ -176,16 +176,6 @@
               "verified": true
             },
             {
-              "ada": "ΨΧΜΧΩΨ3-9Σ8",
-              "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΧΜΧΩΨ3-9Σ8",
-              "kind": "decision",
-              "expected": {
-                "meetingDate": "2026-07-03",
-                "decisionNumber": null
-              },
-              "verified": false
-            },
-            {
               "ada": "Ρ09ΤΩΨ3-ΘΤΝ",
               "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ09ΤΩΨ3-ΘΤΝ",
               "kind": "decision",
@@ -234,16 +224,6 @@
                 "decisionNumber": "43/2026"
               },
               "verified": true
-            },
-            {
-              "ada": "90Ν5ΩΨ3-Κ79",
-              "pdfUrl": "https://diavgeia.gov.gr/doc/90Ν5ΩΨ3-Κ79",
-              "kind": "decision",
-              "expected": {
-                "meetingDate": "2026-07-03",
-                "decisionNumber": null
-              },
-              "verified": false
             },
             {
               "ada": "9Λ2ΟΩΨ3-ΨΚ5",
@@ -409,16 +389,6 @@
           ],
           "notes": "Diavgeia's protocolNumber field carries the decision number.",
           "documents": [
-            {
-              "ada": "ΨΙΔ6ΩΨΔ-5Ο5",
-              "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΙΔ6ΩΨΔ-5Ο5",
-              "kind": "decision",
-              "expected": {
-                "meetingDate": "2026-07-03",
-                "decisionNumber": null
-              },
-              "verified": false
-            },
             {
               "ada": "9ΡΞΔΩΨΔ-ΜΩ3",
               "pdfUrl": "https://diavgeia.gov.gr/doc/9ΡΞΔΩΨΔ-ΜΩ3",
@@ -2088,16 +2058,6 @@
                 "decisionNumber": "68/17-07-2026"
               },
               "verified": true
-            },
-            {
-              "ada": "9ΔΙΖΩ1Ν-3ΩΒ",
-              "pdfUrl": "https://diavgeia.gov.gr/doc/9ΔΙΖΩ1Ν-3ΩΒ",
-              "kind": "decision",
-              "expected": {
-                "meetingDate": "2026-07-03",
-                "decisionNumber": null
-              },
-              "verified": false
             },
             {
               "ada": "ΨΑΚΓΩ1Ν-ΥΩΞ",
