@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "description": "Golden fixture for decision reading (issue #617): run the reader over every document and compare against `expected`. Grouped per city → per administrative body; `otherDocuments` holds a city's documents that belong to no tracked body. `verified: true` labels are document truth confirmed by manual review; `verified: false` labels are trusted but unreviewed. Documents with kind `other` are not deliberative session decisions and must read as meetingDate null. Body notes describe publishing behaviour on Diavgeia.",
+  "description": "Golden fixture for decision reading (issue #617): run the reader over every document and compare against `expected`. Grouped per city → per administrative body; `otherDocuments` holds a city's documents that belong to no tracked body. `verified: true` labels are document truth confirmed by manual review; `verified: false` labels are trusted but unreviewed. Documents with kind `other` are not deliberative session decisions and must read as meetingDate null. Body notes describe publishing behaviour on Diavgeia. Coverage: all 11 supported Greek municipalities are represented; bodies a city has that the fixture deliberately does not cover are listed under bodiesNotCovered with the reason. Demo cities outside the Diavgeia realm (nis, rennes, vouli) are out of scope.",
   "cities": [
     {
       "cityId": "argithea",
@@ -794,6 +794,16 @@
               "verified": false
             }
           ]
+        }
+      ],
+      "bodiesNotCovered": [
+        {
+          "name": "Δημοτικές Κοινότητες (1η–7η)",
+          "reason": "all seven communities publish under one shared unit (84655); excluded 2026-08-14 pending the body-extraction capability"
+        },
+        {
+          "name": "ΔΑΕΜ",
+          "reason": "municipal company, not a deliberative body of the municipality"
         }
       ]
     },
@@ -2714,6 +2724,12 @@
               "verified": true
             }
           ]
+        }
+      ],
+      "bodiesNotCovered": [
+        {
+          "name": "Ζήρεια Α.Ε.",
+          "reason": "municipal company, not a deliberative body of the municipality"
         }
       ]
     },
