@@ -1020,17 +1020,25 @@ program
         const parsed = JSON.parse(fs.readFileSync(file, 'utf-8')) as Record<string, unknown>;
         let rows: Row[];
         let title: string;
-        if (Array.isArray(parsed.documents)) {
-            // Golden fixture shape
-            rows = (parsed.documents as Array<Record<string, unknown>>).map((d) => ({
+        if (Array.isArray(parsed.cities)) {
+            // Golden fixture shape (v3): cities → bodies → documents,
+            // plus per-city otherDocuments outside any tracked body.
+            const toRow = (d: Record<string, unknown>, city: string, body: string): Row => ({
                 ada: d.ada as string,
                 pdfUrl: d.pdfUrl as string,
-                city: d.cityId as string,
-                body: d.body as string,
+                city,
+                body,
                 kind: (d.kind as 'decision' | 'other') ?? 'decision',
                 expected: ((d.expected as Record<string, unknown> | undefined)?.meetingDate as string | null) ?? null,
-                provenance: (d.labelProvenance as string) ?? 'unverified',
-            }));
+                provenance: d.verified ? 'verified' : 'unverified',
+            });
+            rows = (parsed.cities as Array<Record<string, unknown>>).flatMap((c) => [
+                ...((c.bodies as Array<Record<string, unknown>>) ?? []).flatMap((b) =>
+                    ((b.documents as Array<Record<string, unknown>>) ?? []).map((d) =>
+                        toRow(d, c.cityId as string, b.name as string))),
+                ...((c.otherDocuments as Array<Record<string, unknown>>) ?? []).map((d) =>
+                    toRow(d, c.cityId as string, '—')),
+            ]);
             title = `golden fixture v${parsed.version}`;
         } else {
             // Export-file shape (one body, labels from links)
