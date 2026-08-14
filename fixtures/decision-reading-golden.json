@@ -824,9 +824,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-16",
-                "decisionNumber": null
+                "decisionNumber": "626/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "68Ξ8ΩΗΔ-3ΜΩ",
@@ -834,9 +834,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-16",
-                "decisionNumber": null
+                "decisionNumber": "622/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "97Ζ4ΩΗΔ-Γ5Ω",
@@ -855,9 +855,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-16",
-                "decisionNumber": null
+                "decisionNumber": "625/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "62ΖΑΩΗΔ-Κ06",
@@ -865,9 +865,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-30",
-                "decisionNumber": null
+                "decisionNumber": "680/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "9Μ7ΖΩΗΔ-ΦΟ7",
@@ -886,9 +886,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-23",
-                "decisionNumber": null
+                "decisionNumber": "645/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "Ψ2ΟΒΩΗΔ-ΦΝΝ",
@@ -896,9 +896,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-16",
-                "decisionNumber": null
+                "decisionNumber": "611/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "ΡΗΛ8ΩΗΔ-Ω6Ι",
@@ -906,9 +906,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-30",
-                "decisionNumber": null
+                "decisionNumber": "688/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "911ΖΩΗΔ-ΘΩ1",
@@ -916,9 +916,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-23",
-                "decisionNumber": null
+                "decisionNumber": "640/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "ΡΩΖΝΩΗΔ-ΒΟΖ",
@@ -926,9 +926,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-23",
-                "decisionNumber": null
+                "decisionNumber": "636/2026"
               },
-              "verified": false
+              "verified": true
             },
             {
               "ada": "9ΣΧΑΩΗΔ-Λ6Β",
@@ -936,9 +936,9 @@
               "kind": "decision",
               "expected": {
                 "meetingDate": "2026-07-23",
-                "decisionNumber": null
+                "decisionNumber": "639/2026"
               },
-              "verified": false
+              "verified": true
             }
           ]
         },
