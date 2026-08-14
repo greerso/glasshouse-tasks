@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "description": "Golden sample for evaluating model reading of Greek municipal decision documents (issue #617 phase 2). Labels: from-link = the meeting date of the opencouncil link (known ~1.6% bad-link noise, staging incl. Chania backfill, sampled 2026-08-14); unverified = no label yet, fill during adjudication; curated = hand-checked negatives. expected.decisionNumber starts null everywhere and is filled by adjudication. kind=other documents must read as meetingDate null.",
+  "version": 2,
+  "description": "Golden sample for evaluating model reading of Greek municipal decision documents (issue #617). v2 (2026-08-14): all from-link meetingDate labels re-derived with the correct UTC→Athens conversion (v1 had a timezone bug that mislabelled midnight-stored meetings); 66 documents adjudicated manually — labelProvenance=verified rows carry document-truth labels (date AND decisionNumber where read). kind=other documents must read as meetingDate null. from-link labels retain the known bad-link caveat; verified labels are ground truth.",
   "bodies": [
     {
       "cityId": "argithea",
@@ -188,9 +188,9 @@
       "kind": "decision",
       "expected": {
         "meetingDate": "2026-07-18",
-        "decisionNumber": null
+        "decisionNumber": "120/2026"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ9ΟΣΩΨ3-Π6Λ",
@@ -199,22 +199,24 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2026-07-15",
-        "decisionNumber": null
+        "meetingDate": "2026-06-25",
+        "decisionNumber": "100/2026"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: reading correct, link wrong (bad link — see .context/2026-08-14-adjudication-results.md)"
     },
     {
       "ada": "68ΛΠΩΨ3-Γ1Ρ",
       "pdfUrl": "https://diavgeia.gov.gr/doc/68ΛΠΩΨ3-Γ1Ρ",
       "cityId": "argithea",
       "body": "Δημοτική Επιτροπή",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-07-18",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "6ΖΧΧΩΨ3-Ξ3Τ",
@@ -223,10 +225,11 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2026-07-15",
-        "decisionNumber": null
+        "meetingDate": "2026-06-25",
+        "decisionNumber": "99/2026"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: reading correct, link wrong (bad link — see .context/2026-08-14-adjudication-results.md)"
     },
     {
       "ada": "Ψ6ΘΡΩΨ3-ΡΞΜ",
@@ -317,12 +320,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/918ΕΩΨ3-ΦΓΩ",
       "cityId": "argithea",
       "body": "Δημοτική Επιτροπή",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-07-24",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "ΨΕΨΠΩΨ3-Π9Α",
@@ -341,12 +345,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/6ΝΜΡΩΨ3-ΑΦ7",
       "cityId": "argithea",
       "body": "Δημοτικό Συμβούλιο",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-06-25",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "62ΜΛΩΨ3-6ΝΒ",
@@ -1073,12 +1078,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/97Ζ4ΩΗΔ-Γ5Ω",
       "cityId": "chalandri",
       "body": "Δημοτική Επιτροπή",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-07-30",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "92ΦΣΩΗΔ-Ζ7Ν",
@@ -1109,12 +1115,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/9Μ7ΖΩΗΔ-ΦΟ7",
       "cityId": "chalandri",
       "body": "Δημοτική Επιτροπή",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-07-30",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "ΨΘΑΚΩΗΔ-92Β",
@@ -1531,10 +1538,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2025-02-18",
-        "decisionNumber": null
+        "meetingDate": "2025-02-19",
+        "decisionNumber": "39"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΨ99ΩΗ5-Γ86",
@@ -1591,7 +1598,7 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2025-02-18",
+        "meetingDate": "2025-02-19",
         "decisionNumber": null
       },
       "labelProvenance": "from-link"
@@ -1771,10 +1778,11 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2026-07-28",
-        "decisionNumber": null
+        "meetingDate": "2026-07-24",
+        "decisionNumber": "107"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: reading correct, link wrong (bad link — see .context/2026-08-14-adjudication-results.md)"
     },
     {
       "ada": "Ρ4ΞΒΩ1Λ-837",
@@ -1841,24 +1849,26 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/651ΤΩ1Λ-Ζ7Μ",
       "cityId": "samothraki",
       "body": "Δημοτική Επιτροπή",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-07-20",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "9ΦΕΗΩ1Λ-4Μ9",
       "pdfUrl": "https://diavgeia.gov.gr/doc/9ΦΕΗΩ1Λ-4Μ9",
       "cityId": "samothraki",
-      "body": "Δημοτική Επιτροπή",
+      "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2026-07-20",
-        "decisionNumber": null
+        "meetingDate": "2026-07-21",
+        "decisionNumber": "102"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: link pointed at the other body's meeting (cross-body swap); body corrected"
     },
     {
       "ada": "9Ρ5ΒΩ1Λ-ΖΓΡ",
@@ -1900,13 +1910,14 @@
       "ada": "Ρ98ΘΩ1Λ-ΖΛΥ",
       "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ98ΘΩ1Λ-ΖΛΥ",
       "cityId": "samothraki",
-      "body": "Δημοτική Επιτροπή",
+      "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2026-07-20",
-        "decisionNumber": null
+        "meetingDate": "2026-07-21",
+        "decisionNumber": "89"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: link pointed at the other body's meeting (cross-body swap); body corrected"
     },
     {
       "ada": "6ΝΨΤΩ1Λ-ΘΗΟ",
@@ -1949,12 +1960,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ478Ω1Λ-ΦΗ0",
       "cityId": "samothraki",
       "body": "Δημοτικό Συμβούλιο",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-07-06",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "ΕΛΜΩΩ1Λ-ΙΣΩ",
@@ -1972,13 +1984,14 @@
       "ada": "9Ζ4ΨΩ1Λ-Π2Λ",
       "pdfUrl": "https://diavgeia.gov.gr/doc/9Ζ4ΨΩ1Λ-Π2Λ",
       "cityId": "samothraki",
-      "body": "Δημοτικό Συμβούλιο",
+      "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2026-07-21",
-        "decisionNumber": null
+        "meetingDate": "2026-07-20",
+        "decisionNumber": "106"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: link pointed at the other body's meeting (cross-body swap); body corrected"
     },
     {
       "ada": "9ΙΒΞΩ1Λ-ΞΞΦ",
@@ -2033,12 +2046,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/ΨΛΨ0Ω1Λ-ΓΡΤ",
       "cityId": "samothraki",
       "body": "Δημοτικό Συμβούλιο",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-05-06",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "ΨΑΛΞΩ1Λ-Β6Β",
@@ -2048,18 +2062,6 @@
       "kind": "decision",
       "expected": {
         "meetingDate": "2026-07-06",
-        "decisionNumber": null
-      },
-      "labelProvenance": "from-link"
-    },
-    {
-      "ada": "Ψ93ΙΩ1Ν-Γ1Κ",
-      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ93ΙΩ1Ν-Γ1Κ",
-      "cityId": "sparta",
-      "body": "Δημοτικό Συμβούλιο",
-      "kind": "decision",
-      "expected": {
-        "meetingDate": "2026-06-10",
         "decisionNumber": null
       },
       "labelProvenance": "from-link"
@@ -2093,24 +2095,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/ΡΟΛΖΩ1Ν-ΘΞΑ",
       "cityId": "sparta",
       "body": "Δημοτικό Συμβούλιο",
-      "kind": "decision",
+      "kind": "other",
       "expected": {
-        "meetingDate": "2026-05-06",
+        "meetingDate": null,
         "decisionNumber": null
       },
-      "labelProvenance": "from-link"
-    },
-    {
-      "ada": "9ΩΞΑΩ1Ν-ΘΤ2",
-      "pdfUrl": "https://diavgeia.gov.gr/doc/9ΩΞΑΩ1Ν-ΘΤ2",
-      "cityId": "sparta",
-      "body": "Δημοτικό Συμβούλιο",
-      "kind": "decision",
-      "expected": {
-        "meetingDate": "2026-06-10",
-        "decisionNumber": null
-      },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: not a session decision (reader's null was a correct refusal)"
     },
     {
       "ada": "ΨΔΥΒΩ1Ν-ΨΨΣ",
@@ -2563,10 +2554,11 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": "2026-06-30",
-        "decisionNumber": null
+        "meetingDate": "2026-06-16",
+        "decisionNumber": "261"
       },
-      "labelProvenance": "from-link"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: reading correct, link wrong (bad link — see .context/2026-08-14-adjudication-results.md)"
     },
     {
       "ada": "Ψ1ΕΣΩΡΦ-ΧΡΑ",
@@ -2779,10 +2771,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "101/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΛΑΖΩΞΠ-ΒΜΦ",
@@ -2791,10 +2783,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "92/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "63ΡΤΩΞΠ-ΗΧΝ",
@@ -2803,10 +2795,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "95/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΒΝΖΩΞΠ-ΓΦ4",
@@ -2815,10 +2807,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-03",
+        "decisionNumber": "102/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ53ΣΩΞΠ-573",
@@ -2827,10 +2819,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "94/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΙΙΣΩΞΠ-5ΝΠ",
@@ -2839,10 +2831,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "100/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9ΓΘΩΩΞΠ-ΜΚ9",
@@ -2851,10 +2843,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "99/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΥ7ΔΩΞΠ-619",
@@ -2863,10 +2855,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "98/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "96ΖΞΩΞΠ-ΚΜΨ",
@@ -2875,10 +2867,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "97/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΞΘ9ΩΞΠ-29Π",
@@ -2887,10 +2879,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "96/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ20ΣΩΞΠ-ΝΧΜ",
@@ -2899,10 +2891,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "91/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9ΨΑΘΩΞΠ-ΓΡΝ",
@@ -2911,10 +2903,10 @@
       "body": "Δημοτικό Συμβούλιο",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-06-29",
+        "decisionNumber": "76/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΧΨ8ΩΞΠ-Π1Κ",
@@ -2923,10 +2915,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "257/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΟΨΦΩΞΠ-Ψ0Ψ",
@@ -2935,10 +2927,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "259/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9ΩΛΑΩΞΠ-ΨΗΗ",
@@ -2947,10 +2939,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "262/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9Υ6ΘΩΞΠ-Δ0Λ",
@@ -2959,10 +2951,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "261/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΨΡΙΩΞΠ-1ΗΝ",
@@ -2971,10 +2963,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "5/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9ΩΞΔΩΞΠ-Β2Δ",
@@ -2983,10 +2975,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "263/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "93ΝΞΩΞΠ-ΜΞ2",
@@ -2995,10 +2987,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "260/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "6ΤΔΩΩΞΠ-ΡΨΖ",
@@ -3007,10 +2999,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-10",
+        "decisionNumber": "258/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9ΔΓΩΩΞΠ-ΥΟΦ",
@@ -3019,10 +3011,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-06-03",
+        "decisionNumber": "164/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ23ΤΩΞΠ-ΜΡΖ",
@@ -3031,10 +3023,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "246/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ6ΒΜΩΞΠ-70Ν",
@@ -3043,10 +3035,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "4/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ4ΑΤΩΞΠ-Ρ1Π",
@@ -3055,10 +3047,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-29",
+        "decisionNumber": "251/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΒΤΔΩΞΒ-455",
@@ -3067,10 +3059,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-07-28",
+        "decisionNumber": "301/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9ΧΘ6ΩΞΒ-ΔΘΥ",
@@ -3079,10 +3071,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "312/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9Α66ΩΞΒ-Θ3Δ",
@@ -3091,10 +3083,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "311/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "99ΚΜΩΞΒ-ΗΝΤ",
@@ -3103,10 +3095,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "307/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΕΒΟΤΩΞΒ-Φ9Ξ",
@@ -3115,10 +3107,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "306/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΨ9ΖΩΞΒ-ΧΦΚ",
@@ -3127,10 +3119,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "310/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΡΔ6ΩΞΒ-ΘΣΞ",
@@ -3139,10 +3131,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "309/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "90ΓΒΩΞΒ-Σ05",
@@ -3151,10 +3143,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "308/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΔΓΞΩΞΒ-Μ15",
@@ -3163,10 +3155,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "305/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9Ι6ΚΩΞΒ-Β31",
@@ -3175,10 +3167,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "304/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "9ΛΧΒΩΞΒ-ΞΟ5",
@@ -3187,10 +3179,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "303/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΒ85ΩΞΒ-ΒΓΗ",
@@ -3199,10 +3191,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "302/2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ9ΜΥΩ1Ν-ΑΤΚ",
@@ -3211,10 +3203,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-11",
+        "decisionNumber": "300/11-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "99Ξ2Ω1Ν-ΥΦΟ",
@@ -3223,10 +3215,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-11",
+        "decisionNumber": "304/11-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ6Τ9Ω1Ν-19Μ",
@@ -3235,10 +3227,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-11",
+        "decisionNumber": "301/11-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΞ1ΞΩ1Ν-ΙΡΠ",
@@ -3247,10 +3239,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-11",
+        "decisionNumber": "303/11-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΟ9ΑΩ1Ν-3ΗΖ",
@@ -3259,10 +3251,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-11",
+        "decisionNumber": "302/11-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΩ0ΗΩ1Ν-ΒΚΩ",
@@ -3271,10 +3263,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-11",
+        "decisionNumber": "299/11-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΡΤΘΨΩ1Ν-ΤΤΟ",
@@ -3283,10 +3275,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-11",
+        "decisionNumber": "298/11-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΒΓΒΩ1Ν-ΧΝ3",
@@ -3295,10 +3287,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "297/04-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΓΨΧΩ1Ν-Ρ08",
@@ -3307,10 +3299,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "296/04-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "65ΙΠΩ1Ν-521",
@@ -3319,10 +3311,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "295/04-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "6ΧΤΤΩ1Ν-ΙΜ5",
@@ -3331,10 +3323,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "294/04-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "Ψ20ΗΩ1Ν-ΓΒΑ",
@@ -3343,10 +3335,10 @@
       "body": "Δημοτική Επιτροπή",
       "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-04",
+        "decisionNumber": "293/04-08-2026"
       },
-      "labelProvenance": "unverified"
+      "labelProvenance": "verified"
     },
     {
       "ada": "ΨΥΕΥΩ1Ν-ΕΕΦ",
@@ -3392,13 +3384,13 @@
       "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ963Ω1Ν-ΦΔΛ",
       "cityId": "sparta",
       "body": "—",
-      "kind": "other",
+      "kind": "decision",
       "expected": {
-        "meetingDate": null,
-        "decisionNumber": null
+        "meetingDate": "2026-08-03",
+        "decisionNumber": "8/03-08-2026"
       },
-      "labelProvenance": "curated",
-      "notes": "mayor/service act published in the shared collective-organs unit; not a ΔΣ/ΔΕ decision"
+      "labelProvenance": "verified",
+      "notes": "adjudicated 2026-08-14: a session decision of a body opencouncil does not track; previously curated as a negative in error"
     },
     {
       "ada": "9ΞΨ9ΩΞΒ-Ν89",
@@ -3425,6 +3417,32 @@
       },
       "labelProvenance": "curated",
       "notes": "mayoral declaratory act (ΔΙΑΠΙΣΤΩΤΙΚΗ ΠΡΑΞΗ) in the same unit; not a council decision"
+    },
+    {
+      "ada": "Ρ72ΑΩ1Ν-Τ4Λ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ρ72ΑΩ1Ν-Τ4Λ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-07-17",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link",
+      "notes": "replacement for the jun10_3_2026 pair (continuation-session ambiguity)"
+    },
+    {
+      "ada": "Ψ7ΞΔΩ1Ν-ΚΔΖ",
+      "pdfUrl": "https://diavgeia.gov.gr/doc/Ψ7ΞΔΩ1Ν-ΚΔΖ",
+      "cityId": "sparta",
+      "body": "Δημοτικό Συμβούλιο",
+      "kind": "decision",
+      "expected": {
+        "meetingDate": "2026-05-13",
+        "decisionNumber": null
+      },
+      "labelProvenance": "from-link",
+      "notes": "replacement for the jun10_3_2026 pair (continuation-session ambiguity)"
     }
   ]
 }
