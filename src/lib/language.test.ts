@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { getLanguageConfig, DEFAULT_LANGUAGE, LANGUAGES } from "./language.js";
+import { getLanguageConfig, DEFAULT_LANGUAGE, LANGUAGES, isKnownLanguage } from "./language.js";
 
 describe("getLanguageConfig", () => {
     it("returns the Greek config for 'el'", () => {
@@ -32,5 +32,22 @@ describe("getLanguageConfig", () => {
         const en = getLanguageConfig("en");
         expect(en.scribeCode).toBe("eng");
         expect(en.outputDirective.toLowerCase()).toContain("english");
+    });
+});
+
+describe("isKnownLanguage", () => {
+    it("accepts known languages, including 'en'", () => {
+        expect(isKnownLanguage("en")).toBe(true);
+        expect(isKnownLanguage("el")).toBe(true);
+    });
+
+    it("rejects an unrecognized value", () => {
+        expect(isKnownLanguage("xx")).toBe(false);
+    });
+
+    it("rejects inherited Object.prototype property names", () => {
+        expect(isKnownLanguage("toString")).toBe(false);
+        expect(isKnownLanguage("constructor")).toBe(false);
+        expect(isKnownLanguage("hasOwnProperty")).toBe(false);
     });
 });

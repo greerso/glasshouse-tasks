@@ -142,6 +142,11 @@ export function getLanguageConfig(language: CityLanguage | undefined): LanguageC
     return LANGUAGES[language ?? DEFAULT_LANGUAGE] ?? LANGUAGES[DEFAULT_LANGUAGE];
 }
 
+/** True if `value` is a recognized CityLanguage (an own key of LANGUAGES). */
+export function isKnownLanguage(value: string): value is CityLanguage {
+    return Object.hasOwn(LANGUAGES, value);
+}
+
 /**
  * The output-language directive formatted for appending to the end of a prompt:
  * a leading blank line plus the directive, or an empty string for the default
