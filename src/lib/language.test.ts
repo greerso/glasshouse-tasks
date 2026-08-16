@@ -27,4 +27,10 @@ describe("getLanguageConfig", () => {
         expect(getLanguageConfig(undefined)).toBe(LANGUAGES[DEFAULT_LANGUAGE]);
         expect(getLanguageConfig(undefined).scribeCode).toBe("ell");
     });
+
+    it("returns an English config with the eng Scribe code", () => {
+        const en = getLanguageConfig("en");
+        expect(en.scribeCode).toBe("eng");
+        expect(en.outputDirective.toLowerCase()).toContain("english");
+    });
 });

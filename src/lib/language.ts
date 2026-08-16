@@ -122,6 +122,16 @@ export const LANGUAGES: Record<CityLanguage, LanguageConfig> = {
         summaryErrorText: 'Грешка при генерисању резимеа.',
         fixTranscriptNotes: SR_FIX_TRANSCRIPT_NOTES,
     },
+    en: {
+        scribeCode: 'eng',
+        promptName: 'English',
+        outputDirective:
+            'IMPORTANT: All of your output (summaries, subject names, descriptions, notes) must be written in clear American English.',
+        defaultAdministrativeBodyName: 'Board of Mayor and Aldermen',
+        summaryErrorText: 'A summary could not be generated for this item.',
+        fixTranscriptNotes:
+            'The transcript is in American English from a small-town Tennessee municipal meeting. Fix obvious mis-transcriptions of local terms: "Thompson\'s Station", "alderman/aldermen", "BOMA", "rezoning", "ordinance", "resolution", names of Tennessee places.',
+    },
 };
 
 /**
