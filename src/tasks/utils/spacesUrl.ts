@@ -28,6 +28,13 @@ export function spacesPublicBase(): string | undefined {
     const endpoint = process.env.DO_SPACES_ENDPOINT;
     if (!bucket || !endpoint) return undefined;
 
+    // Self-hosted MinIO behind a tunnel/reverse proxy: explicit public base overrides both
+    // the virtual-hosted and dev-proxy heuristics below, and wins even if the endpoint
+    // hostname happens to match the MinIO heuristic (e.g. an internal service name).
+    if (process.env.PUBLIC_FILES_BASE_URL) {
+        return `${process.env.PUBLIC_FILES_BASE_URL.replace(/\/+$/, "")}/${bucket}`;
+    }
+
     if (isUsingMinIO()) {
         const appBase = process.env.PUBLIC_URL || `http://localhost:${process.env.PORT || 3000}`;
         return `${appBase.replace(/\/+$/, "")}/dev/files/${bucket}`;

@@ -64,6 +64,16 @@ export const isUsingMinIO = (): boolean => {
     return endpoint?.includes('minio') || endpoint?.includes('localhost') || false;
 };
 
+/**
+ * True when the S3 client should use path-style addressing + sigv4: either MinIO is detected
+ * by hostname (dev), or S3_FORCE_PATH_STYLE=true is set explicitly (production MinIO behind a
+ * tunnel, whose endpoint hostname won't match the MinIO heuristic). Deliberately separate from
+ * isUsingMinIO(), which also gates dev-only public-URL and route-mounting behavior that
+ * S3_FORCE_PATH_STYLE should not affect.
+ */
+export const shouldForcePathStyle = (): boolean =>
+    isUsingMinIO() || process.env.S3_FORCE_PATH_STYLE === 'true';
+
 export const hasRealSpacesCredentials = (): boolean => {
     const endpoint = process.env.DO_SPACES_ENDPOINT;
     if (!endpoint) return false;

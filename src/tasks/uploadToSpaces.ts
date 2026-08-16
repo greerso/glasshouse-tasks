@@ -5,7 +5,7 @@ import path from 'path';
 import dotenv from 'dotenv';
 import { Task } from './pipeline.js';
 import mime from 'mime/lite';
-import { isUsingMinIO } from '../utils.js';
+import { shouldForcePathStyle } from '../utils.js';
 import { spacesKeyForUrl, spacesUrlForKey } from './utils/spacesUrl.js';
 dotenv.config();
 
@@ -22,8 +22,8 @@ export function createSpacesClient(): aws.S3 {
         accessKeyId: process.env.DO_SPACES_KEY,
         secretAccessKey: process.env.DO_SPACES_SECRET,
         region: "fra1",
-        // Only add MinIO-specific config when needed
-        ...(isUsingMinIO() && {
+        // Only add path-style config when needed (MinIO by hostname, or explicit override)
+        ...(shouldForcePathStyle() && {
             s3ForcePathStyle: true,
             signatureVersion: "v4",
         }),

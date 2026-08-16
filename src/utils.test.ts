@@ -1,5 +1,5 @@
-import { describe, it, expect } from 'vitest';
-import { IdCompressor, validateUrl, validateYoutubeUrl, formatTime, generateSubjectUUID } from './utils.js';
+import { describe, it, expect, afterEach } from 'vitest';
+import { IdCompressor, validateUrl, validateYoutubeUrl, formatTime, generateSubjectUUID, shouldForcePathStyle } from './utils.js';
 
 describe('IdCompressor', () => {
   it('round-trips: add → getShort → getLong', () => {
@@ -68,6 +68,29 @@ describe('validateYoutubeUrl', () => {
     '',
   ])('rejects non-YouTube URL: %s', (url) => {
     expect(validateYoutubeUrl(url)).toBe(false);
+  });
+});
+
+describe('shouldForcePathStyle', () => {
+  const saved = { ...process.env };
+  afterEach(() => { process.env = { ...saved }; });
+
+  it('is true when the MinIO hostname heuristic matches (dev)', () => {
+    process.env.DO_SPACES_ENDPOINT = 'http://localhost:9100';
+    delete process.env.S3_FORCE_PATH_STYLE;
+    expect(shouldForcePathStyle()).toBe(true);
+  });
+
+  it('is true when S3_FORCE_PATH_STYLE=true, regardless of endpoint hostname (production self-hosted MinIO)', () => {
+    process.env.DO_SPACES_ENDPOINT = 'https://minio.internal.example.org';
+    process.env.S3_FORCE_PATH_STYLE = 'true';
+    expect(shouldForcePathStyle()).toBe(true);
+  });
+
+  it('is false when neither the hostname heuristic nor S3_FORCE_PATH_STYLE apply (upstream default)', () => {
+    process.env.DO_SPACES_ENDPOINT = 'https://fra1.digitaloceanspaces.com';
+    delete process.env.S3_FORCE_PATH_STYLE;
+    expect(shouldForcePathStyle()).toBe(false);
   });
 });
 
