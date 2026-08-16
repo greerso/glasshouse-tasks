@@ -25,6 +25,7 @@ import { getExpressAppWithCallbacks, isUsingMinIO, hasRealSpacesCredentials } fr
 import { CallbackServer } from './lib/CallbackServer.js';
 import PyannoteDiarizer from './lib/PyannoteDiarize.js';
 import { CityLanguage, DiarizeResult } from './types.js';
+import { LANGUAGES } from './lib/language.js';
 import devRouter from './routes/dev.js';
 import { createMuxAsset, deleteMuxAsset, hasMuxCredentials } from './lib/mux.js';
 import { MAX_TRANSCRIPTION_SEGMENT_DURATION_SECONDS } from './lib/ScribeTranscribe.js';
@@ -33,11 +34,11 @@ import { getVideoIdAndUrl } from './tasks/downloadYTV.js';
 const program = new Command();
 const app = getExpressAppWithCallbacks();
 
-// Commander coercion for the --language option: reject anything but el/fr/sr
-// so a typo errors out instead of silently falling back to Greek.
+// Commander coercion for the --language option: reject anything not in
+// LANGUAGES so a typo errors out instead of silently falling back to Greek.
 function parseLanguageOption(value: string): CityLanguage {
-    if (value !== 'el' && value !== 'fr' && value !== 'sr') throw new InvalidArgumentError("expected 'el', 'fr' or 'sr'");
-    return value;
+    if (!(value in LANGUAGES)) throw new InvalidArgumentError(`expected one of: ${Object.keys(LANGUAGES).join(', ')}`);
+    return value as CityLanguage;
 }
 
 // Mount MinIO file-serving routes when using local storage (needed for smoke tests)
