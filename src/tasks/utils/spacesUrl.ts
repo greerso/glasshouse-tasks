@@ -18,10 +18,15 @@ import { isUsingMinIO } from "../../utils.js";
  * Development: MinIO is not publicly reachable, so objects are served through this app's
  * `/dev/files/:bucket/*` proxy, which external services (Pyannote) reach via PUBLIC_URL.
  *
- * These are origin URLs, never the CDN edge: we hand them to services that fetch an object
- * once (Pyannote, Scribe, Mux) and to `overwriteSpacesObject`, where an edge cache could
+ * These are meant to be origin URLs, never a CDN edge: we hand them to services that fetch an
+ * object once (Pyannote, Scribe, Mux) and to `overwriteSpacesObject`, where an edge cache could
  * serve a stale copy of an object we just replaced. Consumers that serve files to browsers
  * build their own CDN URLs from the object key.
+ *
+ * An operator-supplied PUBLIC_FILES_BASE_URL is expected to point at the origin too (e.g. a
+ * tunnel/reverse proxy in front of the bucket), even though it may look like a CDN hostname
+ * (`https://cdn.<domain>`) — pointing it at an actual caching edge reintroduces the stale-read
+ * risk above.
  */
 export function spacesPublicBase(): string | undefined {
     const bucket = process.env.DO_SPACES_BUCKET;

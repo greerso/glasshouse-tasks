@@ -123,17 +123,19 @@ describe("spacesUrlForKey", () => {
         expect(spacesKeyForUrl(spacesUrlForKey(key, DEV_PROXY), DEV_PROXY)).toBe(key);
     });
 
-    it("round-trips through PUBLIC_FILES_BASE_URL via the env-derived base (build then parse returns the key)", () => {
+    describe("round-trip through PUBLIC_FILES_BASE_URL via the env-derived base", () => {
         const saved = { ...process.env };
-        process.env.DO_SPACES_BUCKET = "glasshouse";
-        process.env.DO_SPACES_ENDPOINT = "http://minio:9000";
-        process.env.PUBLIC_FILES_BASE_URL = "https://cdn.example.org";
+        afterEach(() => { process.env = { ...saved }; });
 
-        const key = "media/x.mp4";
-        const url = spacesUrlForKey(key);
-        expect(url).toBe("https://cdn.example.org/glasshouse/media/x.mp4");
-        expect(spacesKeyForUrl(url)).toBe(key);
+        it("build then parse returns the key", () => {
+            process.env.DO_SPACES_BUCKET = "glasshouse";
+            process.env.DO_SPACES_ENDPOINT = "http://minio:9000";
+            process.env.PUBLIC_FILES_BASE_URL = "https://cdn.example.org";
 
-        process.env = saved;
+            const key = "media/x.mp4";
+            const url = spacesUrlForKey(key);
+            expect(url).toBe("https://cdn.example.org/glasshouse/media/x.mp4");
+            expect(spacesKeyForUrl(url)).toBe(key);
+        });
     });
 });
