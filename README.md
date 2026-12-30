@@ -36,7 +36,7 @@ The [`pipeline`](src/tasks/pipeline.ts) task orchestrates multiple tasks above i
 
 ### Prerequisites
 
-- Node.js ^20.11.1
+- Node.js ^22.24.0
 - FFmpeg
 - Required API keys (see [Configuration](#configuration) section)
 
