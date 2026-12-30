@@ -898,7 +898,7 @@ async function downloadWithYtDlp(
             }
         },
         // yt-dlp auto-detects Deno (provisioned via the image/flake) to solve YouTube's
-        // JS challenge; no '--js-runtimes node' — node here is v20, below EJS's >= 22 floor.
+        // JS challenge; no '--js-runtimes node': the flake's node may be below EJS's >= 22 floor.
         // --no-playlist: a watch URL carrying &list= would otherwise download every playlist
         // entry into this video's output template (same guard as getInfo).
         additionalOptions: ['--merge-output-format', 'mp4', '--no-playlist'],
