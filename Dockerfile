@@ -1,5 +1,5 @@
-# Use Node.js 20 as the base image
-FROM node:20-alpine AS builder
+# Use Node.js 22 as the base image
+FROM node:22.24.0-alpine AS builder
 
 # Set the working directory
 WORKDIR /app
@@ -23,7 +23,7 @@ RUN apk add --no-cache git \
 RUN --mount=type=cache,target=/root/.npm \
     npm run build
 
-FROM node:20.11.1 AS runner
+FROM node:22.24.0-bookworm AS runner
 # Install the latest Chrome dev package, necessary fonts and libraries
 RUN apt-get update \
     && wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | gpg --dearmor -o /usr/share/keyrings/googlechrome-linux-keyring.gpg \
@@ -63,8 +63,9 @@ RUN mkdir -p /app/bin \
     && chown -R apify:apify /app/bin
 
 # Install Deno — yt-dlp's default JavaScript runtime for YouTube extraction (EJS).
-# yt-dlp needs a JS runtime to solve YouTube's player challenges; Node in this
-# image is v20, below yt-dlp's Node>=22 EJS requirement, so Deno provides it.
+# yt-dlp needs a JS runtime to solve YouTube's player challenges. The image's
+# Node is v22, but the Nix dev shell's may be older, so Deno stays the runtime
+# in both places.
 # yt-dlp enables "deno" by default whenever it's found on PATH.
 RUN DENO_ARCH="$(uname -m)" \
     && curl -fsSL "https://github.com/denoland/deno/releases/latest/download/deno-${DENO_ARCH}-unknown-linux-gnu.zip" -o /tmp/deno.zip \
